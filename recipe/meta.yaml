@@ -1,13 +1,13 @@
 {% set name = "lenstest" %}
-{% set version = "1.0.1" %}
+{% set version = "1.0.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/lenstest-{{ version }}.tar.gz
-  sha256: 5249d32e9e429d9d99c95b95a7f32feceac7e2549d01ce91f08c15d3cc1d8eda
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/lenstest-{{ version }}.tar.gz
+  sha256: b3aabd0ca0eb7e6bfedbb41074b3cf3448387ffb59bb17b0c82f7d6bfac55429
 
 build:
   noarch: python
